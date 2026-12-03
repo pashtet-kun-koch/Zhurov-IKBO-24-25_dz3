@@ -10,7 +10,7 @@ from translator import translate
 
 
 def main():
-    """Read UTF-8 input, translate it and write JSON after successful parsing."""
+    """Read UTF-8 input and write JSON after successful parsing."""
     parser = argparse.ArgumentParser(description="Конфигурация → JSON")
     parser.add_argument("-i", "--input", type=Path, required=True)
     parser.add_argument("-o", "--output", type=Path, required=True)
